@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer subtle dish glow -->
+    <path
+        android:fillColor="#15FFFFFF"
+        android:pathData="M54,34 A24,24 0 0,1 78,58 L30,58 A24,24 0 0,1 54,34 Z" />
+
+    <!-- Cloche Top Knob -->
+    <path
+        android:fillColor="#F6AD55"
+        android:pathData="M54,30 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+
+    <!-- Cloche Main Dome -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,35 C40,35 32,48 32,59 L76,59 C76,48 68,35 54,35 Z" />
+
+    <!-- Cloche Inner Highlight -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M54,37 C44,37 37,47 36,56 L72,56 C71,47 64,37 54,37 Z" />
+
+    <!-- Platter / Tray Base -->
+    <path
+        android:fillColor="#F6AD55"
+        android:pathData="M27,61 C27,59.8 28,59 29.2,59 L78.8,59 C80,59 81,59.8 81,61 C81,62.2 80,63 78.8,63 L29.2,63 C28,63 27,62.2 27,61 Z" />
+
+    <!-- Meal Counter Badge below tray -->
+    <!-- Circular Coin / Calculator badge -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M54,72 m-9,0 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0" />
+    
+    <!-- Ledger Tally / Fork & Knife or Currency / Math glyph in badge -->
+    <!-- Plus / Check / Count tally -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,68 L53,68 L53,76 L51,76 Z M55,68 L57,68 L57,76 L55,76 Z M49,74 L59,70 L59.7,71.5 L49.7,75.5 Z" />
+
+    <!-- Fork on Left side -->
+    <path
+        android:fillColor="#CBD5E0"
+        android:pathData="M22,46 L24,46 L24,54 C24,55 24.5,56 25,56 L25,66 L23,66 L23,56 C22.5,56 22,55 22,54 Z" />
+
+    <!-- Spoon on Right side -->
+    <path
+        android:fillColor="#CBD5E0"
+        android:pathData="M83,46 C85,46 86,48 86,51 C86,54 85,56 83,56 L83,66 L81,66 L81,56 C79,56 78,54 78,51 C78,48 79,46 81,46 Z" />
+</vector>
